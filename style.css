@@ -1,0 +1,27 @@
+body {
+    font-family: sans-serif;
+}
+
+
+header {
+    text-align: center;
+}
+
+H1 {
+    color: blue;
+    font-size: 35px;
+    text-align: center;
+}
+
+h2 {
+    color: orange;
+}
+
+footer {
+    padding: 0px;
+    text-align: center;
+    background-color: blue;
+    color: white;
+    border: 5px blue solid;
+
+}
